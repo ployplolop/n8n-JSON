@@ -2,7 +2,7 @@
 import { ref, onMounted } from 'vue'
 
 
-const API_URL = 'https://kochchakorn.app.n8n.cloud/webhook/equipment-api'
+const API_URL = '/api/equipment-api'
 
 const items = ref([])
 const loading = ref(true)
@@ -24,8 +24,7 @@ const fetchData = async () => {
   } catch (err) {
     error.value = 'ไม่สามารถดึงข้อมูลได้ กรุณาลองใหม่อีกครั้ง'
   } finally {
-    loading.
-    value = false
+    loading.value = false
   }
 }
 
